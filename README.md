@@ -207,6 +207,8 @@ The first dashboard provides an overall view of:
 - Profit Margin by Shipping Mode
 - Sales & Profit by Market
 
+  ![Dashboard](https://github.com/itsdiksha20/Supply-Chain-Delivery-Profitability-Analysis/blob/main/Dashboard%201.png)
+
 ### Dashboard 2 — Delivery & Delay Analysis
 
 The second dashboard focuses on delivery performance and includes:
