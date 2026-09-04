@@ -174,18 +174,20 @@ Examined the relationship between delivery performance and profitability using:
 
 ## Key Analysis & Insights
 
-The analysis was used to answer important business questions related to supply chain performance, including:
+The analysis was conducted to understand delivery performance, profitability, and operational patterns across markets, shipping modes, customer segments, product categories, and order times.
 
-- Which market performs strongest overall based on sales and profitability?
-- Which markets experience higher delivery delays?
-- How do shipping modes compare in terms of delays and profitability?
-- Which customer segments experience higher delays and how does their profitability compare?
-- Which product categories have higher delivery delays?
-- When do delivery delays occur most frequently?
-- Do periods with higher delivery delays also show lower profitability?
-- Which shipping modes contribute the most delayed deliveries?
+### Key Findings
 
-The analysis revealed that delivery delays are a significant issue across the supply chain, with some shipping modes and markets showing considerably higher delay rates than others.
+- **Europe** generated the highest total sales and profit, while **USCA** had the highest profit margin at **11.15%**, making it the strongest market in terms of profitability relative to sales.
+- **Europe** had the highest market-level delay rate at **57.69%**, although delay rates were relatively similar across markets, suggesting that delivery delays are a broad supply chain issue.
+- **First Class** had the highest delay rate at **100%**, followed by **Second Class at 79.83%**, while **Standard Class** had the lowest delay rate at **39.77%** and generated the highest total sales and profit.
+- **Home Office** customers had the highest delay rate at **57.59%**, while Consumer customers generated the highest sales and profit. Delay rates across customer segments were relatively similar.
+- **Golf Bags & Carts** had the highest product-category delay rate at **68.85%**, followed by **Lacrosse at 62.61%** and **Pet Supplies at 61.44%**.
+- Delivery delays showed relatively small variations across days and months, while **12 PM** recorded the highest hourly delay rate at **62.38%**.
+- Higher delivery delay rates did **not consistently correspond to lower profit margins**. For example, 12 PM had the highest delay rate at **62.38%** but also a strong profit margin of **11.64%**.
+- **Standard Class** contributed the largest number of delayed deliveries (**41,023**) mainly because it handled the highest volume of orders, while First Class showed a **100% delay rate**, making it a significant reliability concern.
+
+These findings were used to identify areas requiring further investigation and to develop business recommendations for improving delivery performance and profitability.
 
 ---
 
@@ -217,6 +219,8 @@ The second dashboard focuses on delivery performance and includes:
 - Delayed Deliveries by Shipping Mode
 - Top 10 Categories by Delayed Deliveries
 - Market, Shipping Mode, and Customer Segment filters
+
+  ![Dashboard2](https://github.com/itsdiksha20/Supply-Chain-Delivery-Profitability-Analysis/blob/main/Dashboard%202.png)
 
 ---
 
