@@ -103,7 +103,7 @@ Key performance indicators were analyzed, including:
 - Total Profit
 - Late Deliveries
 - Late Delivery Rate
-- Average Shipping Delay
+- Average Shipping Delay (late order items only: 1.62 days)
 
 ### Delivery Analysis
 
@@ -251,7 +251,7 @@ First Class has a **100% delay rate**, while Second Class has a delay rate of **
 
 ### **4. Reduce Loss-Making Orders**
 
-The analysis identified **33,784 loss-making records**, with a total loss impact of approximately **₹3.88M**. The business should investigate the products, markets, shipping methods, or order characteristics associated with these losses and take steps to improve margins.
+The analysis identified **32,295 loss-making order items**, with a total loss of approximately **3.71M**. The business should investigate the products, markets, shipping methods, or order characteristics associated with these losses and take steps to improve margins.
 
 ### **5. Monitor High-Delay Product Categories**
 
