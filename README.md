@@ -185,7 +185,7 @@ The analysis was conducted to understand delivery performance, profitability, an
 - **Golf Bags & Carts** had the highest product-category delay rate at **68.85%**, followed by **Lacrosse at 62.61%** and **Pet Supplies at 61.44%**.
 - Delivery delays showed relatively small variations across days and months, while **12 PM** recorded the highest hourly delay rate at **62.38%**.
 - Higher delivery delay rates did **not consistently correspond to lower profit margins**. For example, 12 PM had the highest delay rate at **62.38%** but also a strong profit margin of **11.64%**.
-- **Standard Class** contributed the largest number of delayed deliveries (**41,023**) mainly because it handled the highest volume of orders, while First Class showed a **100% delay rate**, making it a significant reliability concern.
+- **Standard Class** contributed the most delayed deliveries (**14,995 orders**, or **41,023 order items**), mainly because it handled the highest volume. First Class showed a **100% delay rate**, making it a significant reliability concern.
 
 These findings were used to identify areas requiring further investigation and to develop business recommendations for improving delivery performance and profitability.
 
